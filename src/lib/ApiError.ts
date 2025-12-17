@@ -1,6 +1,6 @@
 export type ApiErrorCode =
-  | "VALIDATION_ERROR"
   | "FORBIDDEN"
+  | "VALIDATION_ERROR"
   | "NOT_FOUND"
   | "CONFLICT"
   | "DATABASE_ERROR"
